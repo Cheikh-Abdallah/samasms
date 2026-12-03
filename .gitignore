@@ -1,0 +1,4 @@
+app/config.php
+logs/*.log
+.vscode/
+node_modules/
